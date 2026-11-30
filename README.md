@@ -8,7 +8,7 @@ Công cụ kiểm tra và phân tích runtime **Unity IL2CPP** & **XLua** trên 
 
 ## Tải về (Download)
 
-> **Lưu ý:** Vui lòng tải bản phát hành (`.dylib` / `.deb` / `.ipa`) trực tiếp tại mục **[Releases](https://github.com/HHNiOS/DevTool-AOV/releases)** của repository.
+> **Lưu ý:** Vui lòng tải bản phát hành (`.dylib`) trực tiếp tại mục **[Releases](https://github.com/HHNiOS/DevTool-AOV/releases)** của repository.
 
 ---
 
